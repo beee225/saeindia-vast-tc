@@ -56,15 +56,15 @@ export const faculty: Member[] = [
 ]
 
 export const team: Member[] = [
-  { name: 'Vishnu Shankar', role: 'Chairperson', photo: vishnu },
-  { name: 'Adithyadev V S', role: 'Vice chairperson', photo: adithyadev },
-  { name: 'Adisankar S', role: 'Program chair', photo: adisankar },
-  { name: 'Abhin JR', role: 'Reception chair', photo: abhin },
+  { name: 'Vishnu Sankar', role: 'Chairperson', photo: vishnu },
   { name: 'Grace P Raju', role: 'Secretary', photo: grace },
+  { name: 'Adithyadev V S', role: 'Vice chairperson', photo: adithyadev },
+  { name: 'Jayakrishnan A M', role: 'Treasurer', photo: jayakrishnan },
+  { name: 'Nahila N', role: 'SEC representative', photo: nahila },
+  { name: 'Adisankar S', role: 'Program chair', photo: adisankar },
   { name: 'Abhijith S', role: 'Publicity chair', photo: abhijith },
   { name: 'Soorya Kiran M S', role: 'Membership chair', photo: soorya },
-  { name: 'Nahila N', role: 'SEC representative', photo: nahila },
-  { name: 'Jayakrishnan A M', role: 'Treasurer', photo: jayakrishnan },
+  { name: 'Abhin JR', role: 'Reception chair', photo: abhin },
 ]
 
 // Paste the official links between the quotes
