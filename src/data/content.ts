@@ -63,7 +63,7 @@ export const team: Member[] = [
   { name: 'Nahila N', role: 'SEC representative', photo: nahila },
   { name: 'Adisankar S', role: 'Program chair', photo: adisankar },
   { name: 'Abhijith S', role: 'Publicity chair', photo: abhijith },
-  { name: 'Soorya Kiran M S', role: 'Membership chair', photo: soorya },
+  { name: 'SooryaKiran M S', role: 'Membership chair', photo: soorya },
   { name: 'Abhin JR', role: 'Reception chair', photo: abhin },
 ]
 
